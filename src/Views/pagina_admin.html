@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Painel Administrativo</title>
+  <link rel="stylesheet" href="../../public/css/pagina_admin.css">
+</head>
+<body>
+
+
+<header>
+  <div class="logo">
+    <img src="img/logo.png" alt="Logo">
+  </div>
+
+
+  <div class="user-area">
+    <span>Olá, Admin</span>
+    <button onclick="logout()">Sair</button>
+  </div>
+</header>
+
+
+<button id="backBtn" class="hidden" onclick="goHome()">⬅ Voltar</button>
+
+
+<!-- DASHBOARD -->
+<main id="homePage">
+  <h1>Central de Controle</h1>
+
+
+  <div class="cards">
+    <div class="card" onclick="goTo('relatorios')">
+      <h2>Relatórios</h2>
+      <p>Visualizar registros</p>
+    </div>
+
+
+    <div class="card" onclick="goTo('solicitacoes')">
+      <h2>Solicitações de EPI</h2>
+      <p>Ver pedidos recebidos</p>
+    </div>
+  </div>
+</main>
+
+
+<!-- RELATÓRIOS -->
+<main id="relatoriosPage" class="hidden">
+  <h1>Relatórios</h1>
+
+
+  <table>
+    <thead>
+      <tr>
+        <th>Foto</th>
+        <th>Funcionário</th>
+        <th>Estado</th>
+        <th>EPIs Usados</th>
+        <th>Hora</th>
+      </tr>
+    </thead>
+    <tbody id="relatoriosTable"></tbody>
+  </table>
+</main>
+
+
+<!-- SOLICITAÇÕES -->
+<main id="solicitacoesPage" class="hidden">
+  <h1>Solicitações</h1>
+
+
+  <table>
+    <thead>
+      <tr>
+        <th>Funcionário</th>
+        <th>EPI</th>
+        <th>Data e Hora</th>
+      </tr>
+    </thead>
+    <tbody id="solicitacoesTable"></tbody>
+  </table>
+</main>
+
+
+<script src="js/pagina_admin.js"></script>
+</body>
+</html>
