@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Solicitar EPI</title>
+</head>
+<body class="bg-[#1A1A1A] text-white p-6 font-sans">
+    <div class="max-w-lg mx-auto">
+        <h2 class="text-2xl font-bold mb-2">Solicitar EPI</h2>
+        <p class="text-gray-400 text-sm mb-6">Informe qual equipamento precisa ser trocado.</p>
+
+        <form action="processar.php" method="POST" class="space-y-4">
+            <select name="epi_nome" class="w-full bg-[#262626] border border-gray-700 rounded-xl p-4 outline-none">
+                <option>Selecione o equipamento...</option>
+                <option>Capacete</option>
+                <option>Luvas</option>
+                <option>Protetor Auricular</option>
+                <option>Óculos</option>
+                <option>Máscaras</option>
+                <option>Botas</option>
+            </select>
+            <textarea name="motivo" placeholder="Motivo da troca..." class="w-full bg-[#262626] border border-gray-700 rounded-xl p-4 h-32 outline-none"></textarea>
+            <button type="submit" class="w-full bg-yellow-500 text-black font-bold py-4 rounded-xl">ENVIAR PEDIDO</button>
+        </form>
+    </div>
+</body>
+</html>
